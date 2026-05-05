@@ -1,0 +1,243 @@
+/* ========== RESET & BASE (Dark Theme Suave) ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', system-ui, sans-serif;
+  background: #0b0f0f;
+  background-image: radial-gradient(circle at 25% 0%, #1a2a1f 0%, #050505 90%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.2rem;
+  margin: 0;
+  color: #d3d9d4;
+}
+
+/* Container principal (dashboard escuro) */
+.app-container {
+  width: 100%;
+  max-width: 1300px;
+  background: rgba(10, 14, 13, 0.85);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(80, 110, 80, 0.25);
+  border-radius: 2.5rem;
+  box-shadow: 0 30px 50px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(90, 140, 90, 0.2);
+  padding: 2rem 1.8rem;
+  transition: all 0.2s ease;
+}
+
+/* Utilitários */
+h1, h2, h3 {
+  font-weight: 500;
+  letter-spacing: -0.3px;
+  color: #cbd9cc;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  font-family: inherit;
+  transition: all 0.25s ease;
+}
+
+input, textarea, select {
+  font-family: inherit;
+  background: #1b231f;
+  border: 1px solid #334436;
+  border-radius: 1rem;
+  padding: 0.8rem 1.2rem;
+  color: #e3eae3;
+  outline: none;
+  transition: 0.2s;
+  font-size: 0.95rem;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #6f9e6f;
+  box-shadow: 0 0 12px rgba(90, 140, 90, 0.4);
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Botões padrão */
+.btn-primary {
+  background: #2f4232;
+  border: 1px solid #5b7a5b;
+  color: #edf5ed;
+  padding: 0.7rem 1.8rem;
+  border-radius: 2.5rem;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.5);
+}
+
+.btn-primary:hover {
+  background: #3c553e;
+  border-color: #7faa7f;
+  box-shadow: 0 8px 18px rgba(70, 110, 70, 0.5);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #4a5e4a;
+  color: #bfcebf;
+  padding: 0.6rem 1.4rem;
+  border-radius: 2rem;
+}
+
+.btn-outline:hover {
+  background: #1f2c21;
+  border-color: #6d966d;
+}
+
+/* PAINEL PRINCIPAL */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.user-badge {
+  background: #1c2720;
+  padding: 0.5rem 1.2rem;
+  border-radius: 3rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  border: 1px solid #3b543b;
+}
+
+.cargo-tag {
+  background: #2b3b2b;
+  border-radius: 2rem;
+  padding: 0.2rem 1rem;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #c7e0c7;
+}
+
+.prefeito-tag {
+  background: #5a7a4a;
+  color: #0b130b;
+  font-weight: bold;
+}
+
+.turn-prefeito-area {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.secret-input {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.nav-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+  border-bottom: 1px solid #2c3a2e;
+  padding-bottom: 0.8rem;
+}
+
+.tab-btn {
+  background: #1a221c;
+  padding: 0.6rem 1.2rem;
+  border-radius: 2rem;
+  color: #b2c2b2;
+  font-weight: 500;
+  border: 1px solid transparent;
+}
+
+.tab-btn.active {
+  background: #2b402d;
+  border-color: #638563;
+  color: #f0f7f0;
+}
+
+.tab-btn:hover {
+  background: #243026;
+}
+
+.panel {
+  background: #0f1713;
+  border-radius: 1.8rem;
+  padding: 1.8rem;
+  border: 1px solid #2a3b2a;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.form-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  max-width: 600px;
+}
+
+.feedback-message {
+  margin-top: 1rem;
+  font-weight: 500;
+  color: #9bcc9b;
+}
+
+.rules-list {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.rule-item {
+  background: #162117;
+  padding: 0.8rem 1.2rem;
+  border-radius: 1rem;
+  margin-bottom: 0.6rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #2f432f;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .app-container {
+    padding: 1.2rem;
+    border-radius: 1.5rem;
+  }
+  
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .nav-tabs {
+    gap: 0.3rem;
+  }
+  
+  .tab-btn {
+    padding: 0.5rem 0.8rem;
+    font-size: 0.85rem;
+  }
+}

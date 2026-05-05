@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>Servidor Antutu • Painel do Servidor</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Cabeçalho com cargo e botão virar prefeito -->
+    <div class="dashboard-header">
+      <div class="user-badge">
+        <i class="fas fa-user-circle fa-2x" style="color:#7f9f7f;"></i>
+        <div>
+          <span id="displayUsername">Membro</span>
+          <span id="cargoDisplay" class="cargo-tag">MEMBRO</span>
+        </div>
+      </div>
+      <div class="turn-prefeito-area">
+        <div id="prefeitoIndicator" style="font-weight: 500; color:#b5d3b5;" class="hidden">
+          <i class="fas fa-crown"></i> Você é o PREFEITO
+        </div>
+        <button id="toggleSecretBtn" class="btn-outline">
+          <i class="fas fa-chess-king"></i> Virar Prefeito
+        </button>
+        <div id="secretCodeBox" class="secret-input hidden">
+          <input type="password" id="secretCodeInput" placeholder="Código secreto" style="width:130px;">
+          <button id="submitSecretBtn" class="btn-primary" style="padding:0.5rem 1rem;">✓</button>
+          <button id="cancelSecretBtn" class="btn-outline" style="padding:0.4rem 0.8rem;">✕</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navegação -->
+    <div class="nav-tabs" id="navTabs">
+      <button class="tab-btn active" data-tab="inicio"><i class="fas fa-home"></i> Início</button>
+      <button class="tab-btn" data-tab="reclamacoes"><i class="fas fa-exclamation-triangle"></i> Reclamações</button>
+      <button class="tab-btn" data-tab="sugestoes"><i class="fas fa-lightbulb"></i> Sugestões</button>
+      <button class="tab-btn" data-tab="avaliacoes"><i class="fas fa-star"></i> Avaliações</button>
+    </div>
+
+    <!-- Conteúdo dinâmico -->
+    <div id="tabContent" class="panel"></div>
+  </div>
+
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
